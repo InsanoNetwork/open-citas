@@ -1,0 +1,6 @@
+@CitasAPI_HostAddress = http://localhost:5047
+
+GET {{CitasAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
